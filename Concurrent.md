@@ -57,7 +57,7 @@ JVM은 스레드의 생성과 실행을 담당하고, 스레드 관리는 OS의 
 
 실제로 동시에 작업이 수행되는 것은 병렬성이라고 한다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/142b2f92-db98-43b4-b810-54b1f4c76e74/Untitled.png)
+![image](https://github.com/dohyeon-han/be-was/assets/63232876/d61b6fdc-003d-415d-a764-fffdd796fcab)
 
 Java의 concurrent 패키지는 동시성 프로그래밍과 멀티스레드 환경에서 사용되는 다양한 동시성 유틸리티를 제공한다. 이 패키지는 Java 5부터 도입되었으며, 스레드 관리, 동기화, 병렬 처리, 동시성 컬렉션 등을 위한 클래스와 인터페이스를 포함하고 있다.
 
