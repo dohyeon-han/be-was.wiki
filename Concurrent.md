@@ -1,5 +1,3 @@
-# Concurrent
-
 ## Thread
 
 Java는 Thread 클래스를 사용해 스레드를 다룰 수 있다.
