@@ -1,1 +1,1 @@
-Welcome to the be-was wiki!
+WAS wiki입니다.
